@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        android:background="#E0E0E0" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Notifications"
+        android:textColor="#2D3142"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingVertical="12dp">
+        <View android:layout_width="10dp" android:layout_height="10dp" android:background="@drawable/bg_rounded_tag" android:backgroundTint="#1976D2"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Connection Request" android:textStyle="bold" android:textColor="#2D3142"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Minh Hoang wants to connect with you." android:textSize="13sp"/>
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2m ago" android:textSize="12sp" android:textColor="#758195"/>
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F0F0F0"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingVertical="12dp">
+        <View android:layout_width="10dp" android:layout_height="10dp" android:background="@drawable/bg_rounded_tag" android:backgroundTint="#D32F2F"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Weather Alert" android:textStyle="bold" android:textColor="#2D3142"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Online classes today due to heavy rain." android:textSize="13sp"/>
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1h ago" android:textSize="12sp" android:textColor="#758195"/>
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F0F0F0"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingVertical="12dp">
+        <View android:layout_width="10dp" android:layout_height="10dp" android:background="@drawable/bg_rounded_tag" android:backgroundTint="#2E7D32"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Library Reminder" android:textStyle="bold" android:textColor="#2D3142"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Remember to return 'Marketing 101' book." android:textSize="13sp"/>
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5h ago" android:textSize="12sp" android:textColor="#758195"/>
+    </LinearLayout>
+
+</LinearLayout>
